@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box; /*tamanho da caixa*/
+    margin: 0%; /*margem - espaçamento externo*/
+    padding: 0%; /*espaçamento interno*/
+}
+p{
+    color: chartreuse;
+}
+a{
+    color: brown;
+}
+#gui{
+    margin: 50px;
+    padding: 400px;
+    border: solid 70px red; /*borda de conteúdo -*/
+    background-color: darkturquoise;
+    color: black;
+    font-size: 50px;
+    text-align: center;
+    width: 400px; /*largura*/
+    height: 30%; /*altura*/
+}
+#sab{
+    background-color: darksalmon;
+    color: gold;
+    font-size: 50px;
+    text-align: justify;
+    width: 300px;
+    height: 40%;
+}
+/*Box-sizing; border box;
+
+lefth-esquerda
+right-direita
+top-topo
+botton-baixo 
+-espaçamento, vale desde a margin até o padding
+
+-> margin
+    -> border
+        -> padding
+            -> content
+
+*/
